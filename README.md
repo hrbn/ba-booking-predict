@@ -1,13 +1,13 @@
 # British Airways Customer Bookings Prediction
 
-This project predicts whether a British Airways customer will complete a flight booking, and measures which booking details affect that prediction most. All the work is in one Jupyter notebook, bookings.ipynb.
+This project predicts whether a British Airways customer will complete a flight booking, and measures which booking details affect that prediction most.
 
 ## Data
 
 data/customer_booking.csv has 50,000 bookings. 7,478 of them (15%) were completed. Each row describes one booking:
 
 - num_passengers: number of passengers
-- sales_channel: where the booking was made (Internet or Mobile)
+- sales_channel: internet or mobile
 - trip_type: round trip, one way, or circle trip
 - purchase_lead: days between booking and travel
 - length_of_stay: days spent at the destination
@@ -16,7 +16,7 @@ data/customer_booking.csv has 50,000 bookings. 7,478 of them (15%) were complete
 - booking_origin: country the booking was made from
 - wants_extra_baggage, wants_preferred_seat and wants_in_flight_meals: whether the customer added each extra
 - flight_duration: flight length in hours
-- booking_complete: whether the booking was completed (the target)
+- booking_complete: whether they booked the flight (the target)
 
 ## Method
 
